@@ -93,7 +93,7 @@ loop do
 					gets
 				end
 		end
-		break if vida == 0 ## Fin logica de combate
+		break if vida <= 0 ## Fin logica de combate
 		puts "-" * 20
 		if huida == true
 			puts "Huyes del bicho y sigues avanzando"
